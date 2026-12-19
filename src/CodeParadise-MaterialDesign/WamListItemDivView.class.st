@@ -72,7 +72,7 @@ WamListItemDivView >> trailingElement: aMap [
 	eventDictionary := Dictionary new.
 	eventId := aMap
 		at: #trailingAction
-		ifPresent: [ :value | eventDictionary at: #eventId put: #action; at: #data put: value ]
+		ifPresent: [ :value | eventDictionary at: #eventId put: value ]
 		ifAbsent: [ eventDictionary at: #eventId put: #setDetail ].
 
 	^ (self icon: iconName eventDictionary: eventDictionary)

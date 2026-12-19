@@ -9,5 +9,5 @@ Class {
 { #category : 'printing' }
 WamSessionEvent >> eventTypeString [
 
-	^ 'Session '
+	^ 'Session'
 ]
